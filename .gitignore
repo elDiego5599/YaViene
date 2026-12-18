@@ -27,3 +27,10 @@ app_pasajero/ios/Runner/GoogleService-Info.plist
 
 # Grafo local de graphify: caché de búsqueda que se regenera, no es del repo.
 graphify-out/
+
+# Local agent instructions and skills
+AGENTS.md
+CLAUDE.md
+CODEX.md
+GEMINI.md
+.claude/
