@@ -1,6 +1,6 @@
 # YaViene — Transporte público en tiempo real
 
-> **Note:** This project targets Barranquilla, Colombia, so its docs and earlier commit history are in Spanish. New commits are in English.
+> **Note:** This is a personal project developed independently and presented to the Área Metropolitana de Barranquilla (AMB), not an agency or client work. This project targets Barranquilla, Colombia, so its docs and earlier commit history are in Spanish. New commits are in English.
 
 Sistema de monitoreo de buses en tiempo real para ciudades como Barranquilla.
 El GPS va instalado en el bus y publica su posición; el pasajero ve los buses
